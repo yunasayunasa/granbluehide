@@ -1,0 +1,92 @@
+{
+  "images": {
+    "message_window": "assets/images/message_window.png",
+   "vignette_overlay_image": "assets/images/vignette_overlay.png",
+   "vignette_overlay": "assets/images/vignette_overlay.png",
+     "yuna_normal": "assets/images/yuna_smile.png",
+
+      "kaito_normal": "assets/images/kaito_normal.png" ,
+     "bg_school": "assets/images/bg_school.jpg" ,
+    "cg01": "assets/images/event_cg_01.jpg" ,
+     "yuna_angry": "assets/images/title_button.png",
+     "next_arrow": "assets/images/next_arrow.png",
+    "roger_normal": "assets/images/roger_normal.png",
+   
+".tileset_terrain": "assets/images/tileset_terrain.png" ,
+
+ "anila_normal": "assets/images/anila_normal.png",
+ "tartman_normal": "assets/images/tartman_normal.png",
+
+  "bgtest": "assets/images/bgtest.jpg" ,
+  "bgtest2": "assets/images/bgtest2.png" ,
+  "bgtest3": "assets/images/bgtest3.jpeg" ,
+  "bgtest4": "assets/images/bgtest4.png" ,
+  "bgtest5": "assets/images/bgtest5.png" 
+      
+  },
+   "spritesheets": {
+    "walk": {
+      "path": "assets/images/walk.png",
+      "frameWidth": 102,
+      "frameHeight": 115
+    },
+    "anila_walk": {
+      "path": "assets/images/anila_walk.png",
+      "frameWidth": 292,
+      "frameHeight": 292
+    },
+     "tartman_run": {
+      "path": "assets/images/tartman_run.png",
+      "frameWidth": 292,
+      "frameHeight": 292
+    }
+  },
+
+  "tilesets": {
+        "terrain": {
+            "key": "tileset_terrain",
+            "tileWidth": 32,
+            "tileHeight": 32
+        }
+    },
+  "sounds": {
+"popopo": "assets/gyakuten_popopo.mp3",
+"cafe": "assets/cafe.mp3",
+ "bgm_action": "assets/gyakuten_bgm.mp3",
+"ronpa_bgm": "assets/ronpa_bgm.mp3",
+"smash": "assets/smash.mp3"
+  },
+"//": "--- ここからが新しいカテゴリです ---",
+ "prefabs": [
+        { "key": "coin", "path": "data/prefabs/coin.json" },
+        { "key": "my_unit_01", "path": "data/prefabs/my_unit_01.json" }
+    ],
+
+  "file_lists": {
+    "scenarios": {
+      "path": "assets/scenarios/",
+      "type": "text",
+      "list": [
+        "scene1.ks",
+        "scene2.ks",
+        "overlay_test.ks",
+        "test.ks",
+        "test_main.ks",
+        "test_sub.ks"
+      ]
+    },
+    
+    "scene_layouts": {
+      "path": "assets/data/scenes/",
+      "type": "json",
+      "list": [
+        "GameScene.json",
+        "UIScene.json",
+        "stage2.json",
+        "JumpScene.json"
+      ]
+    }
+  }
+}
+
+  

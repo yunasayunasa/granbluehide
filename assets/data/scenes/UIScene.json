@@ -1,0 +1,111 @@
+{
+  "hasJoystick": false,
+  "layers": [
+    {
+      "name": "Foreground",
+      "visible": true,
+      "locked": false
+    },
+    {
+      "name": "Gameplay",
+      "visible": true,
+      "locked": false
+    },
+    {
+      "name": "Background",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "objects": [
+    {
+      "name": "jump_button",
+      "type": "JumpButton",
+      "x": 1100,
+      "y": 540,
+      "depth": 0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "group": "jump_button",
+      "data": {},
+      "registryKey": "jump_button"
+    },
+    {
+      "name": "message_window",
+      "type": "MessageWindow",
+      "x": 646,
+      "y": 577,
+      "depth": 9998,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "group": "jump_button",
+      "data": {},
+      "registryKey": "message_window",
+      "label": "「ようこそ！これは、あなたと一緒に作ったゲームエンジンのチュートリアルです。」"
+    },
+    {
+      "name": "menu_button",
+      "type": "Text",
+      "x": 117,
+      "y": 46,
+      "depth": 10,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "data": {},
+      "registryKey": "menu_button",
+      "text": "MENU",
+      "style": {
+        "fontFamily": "Courier",
+        "fontSize": "36px",
+        "fontStyle": "",
+        "backgroundColor": null,
+        "color": "#fff",
+        "stroke": "#fff",
+        "strokeThickness": 0,
+        "shadowOffsetX": 0,
+        "shadowOffsetY": 0,
+        "shadowColor": "#000",
+        "shadowBlur": 0,
+        "shadowStroke": false,
+        "shadowFill": false,
+        "align": "left",
+        "maxLines": 0,
+        "fixedWidth": 0,
+        "fixedHeight": 0,
+        "resolution": 1,
+        "rtl": false,
+        "testString": "|MÃ‰qgy",
+        "baselineX": 1.2,
+        "baselineY": 1.4,
+        "wordWrapWidth": null,
+        "wordWrapCallback": null,
+        "wordWrapCallbackScope": null,
+        "wordWrapUseAdvanced": false,
+        "metrics": {
+          "ascent": 28.09375,
+          "descent": 8.859375,
+          "fontSize": 36.953125
+        }
+      }
+    },
+    {
+      "name": "bottom_panel",
+      "type": "BottomPanel",
+      "x": 0,
+      "y": 800,
+      "depth": 9999,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "data": {},
+      "registryKey": "bottom_panel"
+    }
+  ]
+}

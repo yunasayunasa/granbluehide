@@ -1,0 +1,449 @@
+{
+  "hasJoystick": true,
+  "layers": [
+    {
+      "name": "Foreground",
+      "visible": true,
+      "locked": false
+    },
+    {
+      "name": "Gameplay",
+      "visible": true,
+      "locked": false
+    },
+    {
+      "name": "Background",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "objects": [
+    {
+      "name": "cg01_2",
+      "type": "Image",
+      "x": 465,
+      "y": 550,
+      "depth": 0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "events": [],
+      "data": {
+        "ignoreGravity": false,
+        "shape": "rectangle"
+      },
+      "texture": "cg01",
+      "physics": {
+        "isStatic": true,
+        "isSensor": false,
+        "gravityScale": 1,
+        "friction": 1,
+        "restitution": 0,
+        "collisionFilter": {
+          "category": 1,
+          "mask": 4294967295
+        }
+      }
+    },
+    {
+      "name": "cg01_3",
+      "type": "Image",
+      "x": 966,
+      "y": 497,
+      "depth": 0,
+      "scaleX": 0.49,
+      "scaleY": 0.49,
+      "angle": 0,
+      "alpha": 1,
+      "group": "floor",
+      "events": [
+        {
+          "trigger": "onOverlap_Start",
+          "actions": "[eval exp=\"f.player_hp = 50\"]",
+          "targetGroup": "player"
+        }
+      ],
+      "data": {
+        "ignoreGravity": false,
+        "shape": "rectangle"
+      },
+      "texture": "cg01",
+      "physics": {
+        "isStatic": true,
+        "isSensor": false,
+        "gravityScale": 1,
+        "friction": 1,
+        "restitution": 0,
+        "collisionFilter": {
+          "category": 1,
+          "mask": 4294967295
+        }
+      }
+    },
+    {
+      "name": "bgtest3_1758338452766",
+      "type": "Image",
+      "x": 640,
+      "y": 360,
+      "depth": 19,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 0,
+      "layer": "Gameplay",
+      "events": [],
+      "data": {},
+      "texture": "bgtest3"
+    },
+    {
+      "name": "bgtest4_1758338485276",
+      "type": "Image",
+      "x": 600,
+      "y": 333,
+      "depth": 20,
+      "scaleX": 0.93,
+      "scaleY": 0.93,
+      "angle": 0,
+      "alpha": 0,
+      "layer": "Gameplay",
+      "events": [
+        {
+          "id": "event_1758339003956",
+          "trigger": "onReady",
+          "nodes": [
+            {
+              "id": "node_1758339008794",
+              "type": "tween",
+              "params": {
+                "to": "1",
+                "time": 500
+              },
+              "x": 50,
+              "y": 150
+            }
+          ],
+          "connections": []
+        }
+      ],
+      "data": {},
+      "texture": "bgtest4"
+    },
+    {
+      "name": "bgtest3_1758338618267",
+      "type": "Image",
+      "x": 640,
+      "y": 360,
+      "depth": 20,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 0,
+      "layer": "Gameplay",
+      "events": [
+        {
+          "id": "event_1758338736052",
+          "trigger": "onReady",
+          "nodes": [
+            {
+              "id": "node_1758338741992",
+              "type": "tween",
+              "params": {
+                "to": "0.8"
+              },
+              "x": 50,
+              "y": 150
+            }
+          ],
+          "connections": []
+        }
+      ],
+      "data": {},
+      "texture": "bgtest3"
+    },
+    {
+      "name": "tartman_run_1758964419196",
+      "type": "Image",
+      "x": 617,
+      "y": 1167,
+      "depth": 0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "events": [],
+      "data": {},
+      "texture": "__DEFAULT"
+    },
+    {
+      "name": "anila_walk_1758964517325",
+      "type": "Image",
+      "x": 850,
+      "y": 1296,
+      "depth": 0,
+      "scaleX": 0.38,
+      "scaleY": 0.38,
+      "angle": 0,
+      "alpha": 1,
+      "events": [],
+      "data": {},
+      "texture": "__DEFAULT"
+    },
+    {
+      "name": "player",
+      "type": "Sprite",
+      "x": 286,
+      "y": 298,
+      "depth": 0,
+      "scaleX": 0.65,
+      "scaleY": 0.65,
+      "angle": 0,
+      "alpha": 1,
+      "layer": "Gameplay",
+      "group": "player",
+      "events": [],
+      "components": [
+        {
+          "type": "PlayerController",
+          "params": {}
+        },
+        {
+          "type": "Scrollable",
+          "params": {
+            "speed": -5
+          }
+        },
+        {
+          "type": "Interactor",
+          "params": {}
+        },
+        {
+          "type": "AnimationController",
+          "params": {}
+        }
+      ],
+      "anim_prefix": "anila",
+      "data": {
+        "ignoreGravity": false,
+        "shape": "rectangle"
+      },
+      "texture": "anila_walk",
+      "physics": {
+        "isStatic": false,
+        "isSensor": false,
+        "gravityScale": 1,
+        "friction": 0.1,
+        "restitution": 0,
+        "collisionFilter": {
+          "category": 1,
+          "mask": 4294967295
+        }
+      }
+    },
+    {
+      "name": "tartman",
+      "type": "Sprite",
+      "x": 983,
+      "y": 274,
+      "depth": 0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "alpha": 1,
+      "layer": "Gameplay",
+      "events": [],
+      "components": [
+        {
+          "type": "NpcController",
+          "params": {}
+        },
+        {
+          "type": "WanderComponent",
+          "params": {}
+        },
+        {
+          "type": "AnimationController",
+          "params": {}
+        },
+        {
+          "type": "ChaseComponent",
+          "params": {
+            "detectionType": "vision"
+          }
+        },
+        {
+          "type": "ReturnHomeComponent",
+          "params": {}
+        }
+      ],
+      "anim_prefix": "tartman",
+      "data": {
+        "stateMachine": {
+          "initialState": "idle",
+          "states": {
+            "idle": {
+              "onEnter": {
+                "nodes": [
+                  {
+                    "id": "node_1759038240428",
+                    "type": "wait",
+                    "params": {
+                      "time": 2000
+                    },
+                    "x": 50,
+                    "y": 50
+                  }
+                ],
+                "connections": []
+              },
+              "onUpdate": {
+                "nodes": [
+                  {
+                    "id": "node_1759038330040",
+                    "type": "distance_check",
+                    "params": {
+                      "target1": "self",
+                      "target2": "player",
+                      "distance": 100
+                    },
+                    "x": 50,
+                    "y": 50
+                  },
+                  {
+                    "id": "node_1759038348207",
+                    "type": "state_transition",
+                    "params": {
+                      "to": "chase",
+                      "target": "source"
+                    },
+                    "x": 638,
+                    "y": 0
+                  },
+                  {
+                    "id": "node_1759038385208",
+                    "type": "timer_check",
+                    "params": {
+                      "duration": 2000,
+                      "id": "idle_wait"
+                    },
+                    "x": 50,
+                    "y": 419
+                  },
+                  {
+                    "id": "node_1759038555078",
+                    "type": "state_transition",
+                    "params": {
+                      "to": "decide_walk",
+                      "target": "source"
+                    },
+                    "x": 602,
+                    "y": 589
+                  }
+                ],
+                "connections": [
+                  {
+                    "fromNode": "node_1759038330040",
+                    "fromPin": "output_near",
+                    "toNode": "node_1759038348207",
+                    "toPin": "input"
+                  },
+                  {
+                    "fromNode": "node_1759038385208",
+                    "fromPin": "output_finished",
+                    "toNode": "node_1759038555078",
+                    "toPin": "input"
+                  }
+                ]
+              },
+              "onExit": {
+                "nodes": [],
+                "connections": []
+              }
+            },
+            "decide_walk": {
+              "onEnter": {
+                "nodes": [
+                  {
+                    "id": "node_1759053159541",
+                    "type": "timer_check",
+                    "params": {
+                      "duration": 1000,
+                      "id": "Walk_timer"
+                    },
+                    "x": 50,
+                    "y": 50
+                  }
+                ],
+                "connections": []
+              },
+              "onUpdate": {
+                "nodes": [],
+                "connections": []
+              },
+              "onExit": {
+                "nodes": [],
+                "connections": []
+              }
+            }
+          }
+        },
+        "ignoreGravity": false,
+        "shape": "rectangle"
+      },
+      "texture": "tartman_run",
+      "physics": {
+        "isStatic": false,
+        "isSensor": false,
+        "gravityScale": 1,
+        "friction": 0.1,
+        "restitution": 0,
+        "collisionFilter": {
+          "category": 1,
+          "mask": 4294967295
+        }
+      }
+    }
+  ],
+  "animations": [
+    {
+      "key": "anila_idle",
+      "texture": "anila_walk",
+      "frames": {
+        "start": 0,
+        "end": 0
+      },
+      "frameRate": 1,
+      "repeat": 0
+    },
+    {
+      "key": "tartman_idle",
+      "texture": "tartman_run",
+      "frames": {
+        "start": 0,
+        "end": 0
+      },
+      "frameRate": 10,
+      "repeat": -1
+    },
+    {
+      "key": "anila_walk_right",
+      "texture": "anila_walk",
+      "frames": {
+        "start": 0,
+        "end": 3
+      },
+      "frameRate": 10,
+      "repeat": -1
+    },
+    {
+      "key": "tartman_walk_right",
+      "texture": "tartman_run",
+      "frames": {
+        "start": 1,
+        "end": 4
+      },
+      "frameRate": 10,
+      "repeat": -1
+    }
+  ]
+}
